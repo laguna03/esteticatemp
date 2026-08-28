@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIÈRE — Beauty, Reimagined</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Barra de progreso -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navegación -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="logo">LUMIÈRE</a>
+    <ul class="nav-links">
+      <li><a href="#" data-section="services">Services</a></li>
+      <li><a href="#" data-section="experience">Experience</a></li>
+      <li><a href="#" data-section="contact">Contact</a></li>
+      <li><a href="#" class="book-btn">Book Now</a></li>
+    </ul>
+    <button class="language-toggle" id="languageToggle" type="button" aria-label="Cambiar a español">ES</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Menú móvil -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="close-btn" id="mobileCloseBtn" aria-label="Close menu">Close</button>
+    <a href="#" data-section="services">Services</a>
+    <a href="#" data-section="experience">Experience</a>
+    <a href="#" data-section="contact">Contact</a>
+    <a href="#" class="book-btn">Book Now</a>
+    <button class="language-toggle mobile-language-toggle" id="mobileLanguageToggle" type="button" aria-label="Cambiar a español">ES</button>
+  </div>
+
+  <!-- Contenedor principal -->
+  <div class="scroll-container" id="scrollContainer">
+
+    <!-- Video fijo -->
+    <div class="video-wrapper" id="videoWrapper">
+      <video id="mainVideo" muted playsinline preload="metadata">
+        <source src="estetica.mp4" type="video/mp4" />
+      </video>
+      <canvas id="fallbackCanvas"></canvas>
+    </div>
+
+    <!-- Capa de contenido -->
+    <div class="overlay-content" id="overlayContent">
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator" id="scrollIndicator">
+        <span class="label">Scroll to explore</span>
+        <div class="line"></div>
+      </div>
+
+      <!-- SECCIÓN: HERO (0% – 20%) -->
+      <section class="section-content hero" id="section-hero" data-section="0">
+        <div class="inner">
+          <div class="eyebrow">SKINCARE / AESTHETICS / RITUAL</div>
+          <h1 class="headline">Skin,<br />Thoughtfully Cared For.</h1>
+          <p class="description">Personalized skin treatments and quiet rituals for feeling at home in your skin.</p>
+          <div class="cta-group">
+            <button class="cta primary" onclick="alert('Book your experience')">Book Your Experience</button>
+            <button class="cta secondary" onclick="document.getElementById('section-services').scrollIntoView({behavior:'smooth'})">Explore Services</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: SERVICES (25% – 50%) -->
+      <section class="section-content pos-left" id="section-services" data-section="1">
+        <div class="inner">
+          <div class="eyebrow">01 — SERVICES</div>
+          <h2 class="headline">Rituals for<br />Your Skin.</h2>
+          <p class="description">Intentional treatments that meet your skin where it is and help it feel its best.</p>
+          <ul class="service-list">
+            <li><strong>SKINCARE</strong><span>Personalized treatments and skincare rituals.</span></li>
+            <li><strong>AESTHETICS</strong><span>Modern aesthetic experiences focused on natural results.</span></li>
+            <li><strong>BEAUTY</strong><span>Curated beauty services and products.</span></li>
+            <li><strong>SELF-CARE</strong><span>Intentional experiences designed to help you slow down and reconnect.</span></li>
+          </ul>
+        </div>
+        <span class="section-number">01</span>
+      </section>
+
+      <!-- SECCIÓN: EXPERIENCE (55% – 75%) -->
+      <section class="section-content pos-right" id="section-experience" data-section="2">
+        <div class="inner">
+          <div class="eyebrow">02 — THE EXPERIENCE</div>
+          <h2 class="headline">Care You<br />Can Feel.</h2>
+          <p class="description">Every appointment begins with listening, thoughtful touch, and a plan made for you.</p>
+          <div class="experience-tags">
+            <span>Personalized</span>
+            <span>Intentional</span>
+            <span>Elevated</span>
+          </div>
+        </div>
+        <span class="section-number">02</span>
+      </section>
+
+      <!-- SECCIÓN: CONTACT (80% – 100%) -->
+      <section class="section-content pos-center" id="section-contact" data-section="3">
+        <div class="inner contact-form">
+          <div class="eyebrow">03 — LET'S CONNECT</div>
+          <h2 class="headline">Your Skin Story<br />Starts Here.</h2>
+          <p class="description">Tell us what your skin needs. We will create a considered ritual around it.</p>
+          <div class="cta-group">
+            <button class="cta primary" onclick="alert('Book Now')">Book Now</button>
+            <button class="cta secondary" onclick="alert('Contact Us')">Contact Us</button>
+          </div>
+          <div class="contact-details">
+            <span>+1 (555) 123-4567</span>
+            <span>hello@lumiere.com</span>
+            <span>New York, NY</span>
+            <span>@lumiere.beauty</span>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /overlay-content -->
+  </div><!-- /scroll-container -->
+
+  <!-- Productos recomendados, fuera de la experiencia de video -->
+  <section class="product-showcase" id="productShowcase">
+    <div class="product-showcase-header">
+      <div>
+        <div class="eyebrow" data-product-copy="eyebrow">THE STUDIO EDIT</div>
+        <h2 data-product-copy="title">Chosen for<br /><em>your ritual.</em></h2>
+      </div>
+      <p data-product-copy="description">A considered edit of daily essentials selected to support healthy, luminous skin between appointments.</p>
+    </div>
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="product-image product-image-cleanser">
+          <img src="01.jpeg" alt="The Comfort Cleanser bottle in a calm bathroom setting" />
+        </div>
+        <div class="product-info">
+          <div class="product-meta"><span>01</span><span data-product-copy="cleanserType">Cleanse</span></div>
+          <h3 data-product-copy="cleanserName">The Comfort Cleanser</h3>
+          <p data-product-copy="cleanserDescription">A soft, milky cleanse that removes the day without leaving skin feeling tight.</p>
+          <a href="#" class="product-link" data-product-copy="shop">Discover product</a>
+        </div>
+      </article>
+      <article class="product-card product-card-featured">
+        <div class="product-image product-image-serum">
+          <img src="03.jpeg" alt="The Renewal Serum bottle on a ceramic tray" />
+        </div>
+        <div class="product-info">
+          <div class="product-meta"><span>02</span><span data-product-copy="serumType">Treat</span></div>
+          <h3 data-product-copy="serumName">The Renewal Serum</h3>
+          <p data-product-copy="serumDescription">A concentrated daily ritual for a smoother, calmer, more even-looking complexion.</p>
+          <a href="#" class="product-link" data-product-copy="shop">Discover product</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="product-image product-image-spf">
+          <img src="02.jpeg" alt="The Daily Veil SPF 50 products in a bright studio" />
+        </div>
+        <div class="product-info">
+          <div class="product-meta"><span>03</span><span data-product-copy="spfType">Protect</span></div>
+          <h3 data-product-copy="spfName">The Daily Veil SPF 50</h3>
+          <p data-product-copy="spfDescription">Weightless daily protection with a sheer finish that leaves skin comfortable and bright.</p>
+          <a href="#" class="product-link" data-product-copy="shop">Discover product</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo">LUMIÈRE</span>
+        <p>© 2025 LUMIÈRE Beauty. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
